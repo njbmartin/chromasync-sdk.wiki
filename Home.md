@@ -1,3 +1,5 @@
+_Please note: Documentation is currently lacking as the API is constantly changing._
+
 #Built-in Lua support
 Anyone can customise in-game effects supported by Chroma Sync or even script beautiful lighting effects that would be impossible with Razer's Chroma Configurator.
 
